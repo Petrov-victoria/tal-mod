@@ -69,3 +69,4 @@ The patchable matrix accepts multiple source-to-destination routes, letting you 
 Tal Mod is a plugin for Windows 10/11 music production. VST is a trademark of Steinberg Media Technologies GmbH. All other product and company names are trademarks of their respective owners.
 
 <!-- m:9d5faa4630 -->
+
